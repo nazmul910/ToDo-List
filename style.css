@@ -1,0 +1,101 @@
+body{
+    margin: 0px;
+    background-color: rgba(0, 0, 255, 0.432);
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    padding: 0px 30px;
+    width: 60%;
+    background-color: white;
+    border: none;
+}
+.todo_title{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+}
+
+.formInput{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.formInput input{
+    width: 280px;
+    padding: 8px 20px;
+}
+.formInput button{
+    background-color: green;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    padding: 0px 20px;
+    transition: all ease-in-out .3s;
+    cursor: pointer;
+}
+.formInput button:hover{
+    background-color: rgb(30, 216, 30); 
+    box-shadow: 5px 5px rgba(128, 128, 128, 0.32);
+}
+
+.search_section{
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid gray;
+    padding-bottom: 20px;
+}
+
+.search_section input{
+    width: 280px;
+    padding: 8px 20px;
+}
+ul li{
+    list-style: none;
+}
+.taskItem{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.task{
+    display: flex;
+    gap: 20px;
+}
+.title_section{
+    display: flex;
+    gap: 5px;
+}
+.completed{
+    text-decoration: line-through;;  
+}
+.edit{
+    background-color: green;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    padding: 6px 20px;
+    transition: all ease-in-out .3s;
+    cursor: pointer;
+}
+.edit:hover{
+    background-color: rgb(30, 216, 30); 
+    box-shadow: 2px 5px rgba(128, 128, 128, 0.32);
+}
+.delete{
+    background-color: rgba(255, 0, 0, 0.635);
+    border: none;
+    color: white;
+    border-radius: 5px;
+    padding: 6px 20px;
+    transition: all ease-in-out .3s;
+    cursor: pointer;
+}
+.delete:hover{
+    background-color: red; 
+    box-shadow: 2px 5px rgba(128, 128, 128, 0.32);
+}
